@@ -4,7 +4,7 @@
 
 группа: М25-555,
 
-commit SHA,
+commit SHA: 8ab30b2e1acd0bbc5da4f980b7bc6b52658c60ec,
 
 Python: Python 3.12, 
 
